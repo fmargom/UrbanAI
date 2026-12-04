@@ -26,7 +26,7 @@ Managing a shared community space (like an urban garden) usually happens in busy
 
 ---
 
-## 🧠 What This Project Demonstrates (For Recruiters)
+## 🧠 What This Project Demonstrates
 
 This project reflects my approach to building **practical, end-to-end Applied AI systems**:
 
